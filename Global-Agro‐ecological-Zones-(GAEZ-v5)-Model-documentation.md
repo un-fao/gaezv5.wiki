@@ -1,8 +1,5 @@
 ### Welcome to the wiki of the GAEZ version 5 methodology
 
-# GAEZ methodology
-_Version 5.0_
-
 The Agro-Ecological Zones (AEZ) methodology is a successful approach used in land evaluation to support sustainable agricultural development. AEZ relies on well-established land evaluation principles to assess natural resources for identifying suitable agricultural land utilization options. It identifies resource limitations and opportunities based on plant eco-physiological characteristics, climatic and edaphic requirements of crops and it uses these for evaluating suitability and production potentials for individual crop types under specific input and management conditions. Managing the constraints imposed by agro-ecological conditions and knowing what the most viable crop options are, can facilitate planning decisions and induce choices that, while more productive, are sustainable and resilient to climatic variability. 
 
 The Food and Agriculture Organization of the United Nations (FAO) and the International Institute for Applied Systems Analysis ([IIASA](https://iiasa.ac.at/)) have cooperated over several decades to develop and implement the AEZ modelling framework and databases. Both FAO and IIASA have been employing AEZ for evaluating land utilization potentials of natural resources in numerous assessments at global, regional and national scales. 
