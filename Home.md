@@ -12,6 +12,9 @@ The current version of GAEZ (GAEZ v5) estimates sustainable crop production pote
 
 This model system documentation provides updated information on the GAEZ v5 methodological structure and describes the conceptual framework of individual assessment modules in ten chapters. Model input parameters and additional technical information are provided in appendices. The document will support users of the GAEZ v5 data portal and is specifically recommended for AEZ modelers and users such as researchers and planners at national and international research institutes and multilateral organizations dealing with sustainable utilization of land resources, agricultural development and food security. 
 
+
+## Foreword
+
 ## Acknowledgements
 
 ## Abbreviations and acronyms
