@@ -19,3 +19,39 @@ This model system documentation provides updated information on the GAEZ v5 meth
 ## Acknowledgements
 
 ## Abbreviations and acronyms
+| Acronym  | Description                                                           |
+|----------|-----------------------------------------------------------------------|
+| AEZ      | Agro-Ecological Zones                                                 |
+| AWC      | Available soil Water Capacity                                         |
+| CMIP6    | Coupled Model Inter-comparison Project Phase 6                        |
+| DEM      | Digital Elevation Model                                               |
+| ESM      | Earth System Model                                                    |
+| ETa      | Actual evapotranspiration                                             |
+| ETm      | Maximum evapotranspiration                                            |
+| ETo      | Reference evapotranspiration                                          |
+| FAO      | Food and Agriculture Organization of the United Nations               |
+| Fm       | Modified Fournier Index                                               |
+| GAEZ     | Global Agro-ecological Zones                                          |
+| HI       | Harvest index                                                         |
+| HWSD     | Harmonized World Soil Database                                        |
+| IIASA    | International Institute for Applied System Analysis                   |
+| IPCC     | Intergovernmental Panel on Climate Change                             |
+| ISI-MIP  | Inter-Sectoral Impact Model Inter-comparison Project                  |
+| KBA      | Key Biodiversity Areas                                                |
+| LAI      | Leaf Area Index                                                       |
+| LCCS     | Land Cover Classification System                                      |
+| LGP      | Length of Growing Period                                              |
+| LGPt5    | Temperature Growing Period                                            |
+| LGPt10   | Frost Free Period                                                     |
+| LUTs     | Land Utilization Types                                                |
+| NPP      | Net Primary Production                                                |
+| P/ETo    | Moisture Availability Index                                           |
+| RCPs     | Representative Concentration Pathways                                 |
+| SOLAW    | Status of Land and Water Resources for Food and Agriculture           |
+| SQ       | Soil Quality                                                          |
+| SRTM     | Shuttle Radar Topography Mission                                      |
+| SSPs     | Shared Socio-economic Development Pathways                            |
+| WDPA     | World Database of Protected Areas                                     |
+| WDe      | Water Deficit                                                         |
+
+
