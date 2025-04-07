@@ -35,7 +35,7 @@ Figure 9-2 shows potential attainable cereal yields computed on the basis of GAE
 
 *Figure 9-2 Potential attainable yields of downscaled cereal cropping patterns in current cropland*
  
-Source: FAO and IIASA, 2025
+*Source: FAO and IIASA, 2025*
 
 Figure 9-3 presents a map of actual cereal yields as obtained by downscaling of statistical data of 2009–2011 cereal harvested areas and production in Module VI. The figure shown here represents an aggregation of results based on separate downscaling of all cereal production in terms of wheat, rice, maize, sorghum, millet, barley and other cereals, i.e., the commodities 1–7 in the list of 26 crops/crop groups distinguished in the downscaling.
 
@@ -43,11 +43,11 @@ An estimate of apparent yield gaps is then derived by comparing actual to potent
 
 *Figure 9-3 Yields of downscaled cereal production in current rain-fed and irrigated cropland, 2009–2011*
  
-Source: FAO and IIASA, 2025
+*Source: FAO and IIASA, 2025*
 
 *Figure 9-4 Yield achievement ratio (100xactual/potential) of cereals in the cropland of 2009–2011*
  
-Source: FAO and IIASA, 2025
+*Source: FAO and IIASA, 2025*
 
 
 As can be concluded from Figure 9-4, available data suggests that in the recent past the highest yield achievement ratios were obtained in Europe, North America and parts of China and Brazil. The largest yield gaps clearly occurred in sub-Saharan Africa. Prevailing yield gaps can have many causes, including lack of inputs and poor access to technologies, limitations due to storage, processing and marketing, large climatic variability and other production risks, distorted farmgate prices, to name a few. A global analysis and clustering of widespread yield gap syndromes, based on GAEZ products, can be found in Pradhan et al. (2015)
