@@ -8,7 +8,7 @@ A schematic representation of the information flow in Module VII is presented in
 
 *Figure 9 1 Information flow in Module VII*
 
-![image](https://github.com/user-attachments/assets/8215c264-ea3f-400d-ac38-63b4291f25de)
+![image](https://github.com/user-attachments/assets/68a7308e-138c-4b39-9daf-0d2465bf60af)
 
  
 Yield and production gaps are estimated by comparing simulated potential and downscaled statistical yield and production of main food, feed and fiber crops.
@@ -21,7 +21,7 @@ For 22 of the 26 main commodities, comprising a country’s total crop productio
 
 *Table 9-1 Crops/crop aggregates included in GAEZ v5 analysis of yield and production gaps*
 
-![image](https://github.com/user-attachments/assets/05a16c03-14c5-4861-be87-1086429d3fb1)
+![image](https://github.com/user-attachments/assets/d8c88f2d-2b36-4bac-9d1e-82998572cb11)
 
 Table 9-1 shows the 26 crops/crop groups obtained by downscaling of statistical data into spatial rasters at 5 arc-minute resolution in GAEZ v5. It is important to note that together these 26 crop commodities represent all recorded crop production of each delineated spatial allocation unit (i.e., a country) for which crop statistics were collected. Table 9-1 further shows the available GAEZ LUTs simulated under the historical climate of period 1981–2000 & 2001–2020, which were used to compile respective commodity-wise production potentials. For instance, GAEZ simulates 20 different wheat LUTs under high input/advanced management assumptions. The algorithm selects in each grid cell the most productive LUT for defining the potential of wheat cultivation in this location.
 
