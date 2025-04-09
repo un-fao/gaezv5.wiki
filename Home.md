@@ -1,6 +1,6 @@
 _Welcome to the wiki of the GAEZ version 5 methodology_
 
-# Global Agro-ecological Zones (GAEZ v5) Model documentation
+# Global Agro-ecological Zoning (GAEZ v5) Model documentation
 
 The 2030 Agenda for Sustainable Development puts a strong emphasis on an integrated approach to achieving Sustainable Development Goals (SDGs) that can harness synergies and minimize potential trade-offs. Agriculture systems worldwide must become more productive and less wasteful. Sustainable agricultural practices and food systems, including both production and consumption, must be pursued from a holistic and integrated perspective. The sustainable use of land resources, notably in agriculture, can play an important role in accelerating the achievement of many SDGs. 
 More innovations and coordinated efforts are needed to sustainably improve the global supply chain, decrease food losses and waste, and ensure that all who are suffering from hunger and malnutrition have access to safe and nutritious food. The current trajectory of growth in agricultural production is unsustainable because of its negative impacts on natural resources and the environment. One-third of farmland is degraded, up to 75 percent of crop genetic diversity has been lost and 22 percent of animal breeds are at risk. Land, water, healthy soils and plant genetic resources are key inputs into food production, and their growing scarcity in many parts of the world with increased environmental challenges, such as climate change, make it imperative to use and manage them sustainably. 
