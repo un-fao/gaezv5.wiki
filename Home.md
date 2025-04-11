@@ -21,7 +21,7 @@ FAO & IIASA. 2025. Global Agro-ecological Zoning version 5 (GAEZ v5) Model docum
 ## Acknowledgements
 The work on the Global Agro-Ecological Zoning version 5 (GAEZ v5) would not have been possible without the dedicated work of Günther Fischer, Harrij van Velthuizen, and Sylvia Tramberend from IIASA; Freddy Nachtergaele; and Federica Chiozza, Mathieu Henry, and Livia Peiser from FAO.
 Special thanks go to Dario Spiller, Rutendo Mukaratirwa, Shahla Asgharinia, Filippo Sarvia, Giulia Conchedda, and Gianluca Franceschini at FAO for their invaluable support. At FAO, the support of colleagues from the Land and Water Division and Digital FAO and Agro-Informatics Division is gratefully acknowledged.
-The authors wish to thank all those who provided feedback and insights throughout the GAEZ v5 consultations over the years, helping to enhance land evaluation and refine the GAEZ methodological framework.
+The authors wish to thank all those who provided feedback and insights throughout the GAEZ v5 meetings and consultations over the years, helping to enhance land evaluation and refine the GAEZ methodological framework.
 
 
 ## Abbreviations and acronyms
