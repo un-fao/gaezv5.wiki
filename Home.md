@@ -15,10 +15,13 @@ The current version of GAEZ v5 provides a further update of input data and exten
 
 This model system documentation provides updated information on the GAEZ v5 methodological structure and describes the conceptual framework of individual assessment modules in ten chapters. Model input parameters and additional technical information are provided in appendices. The document will also support users accessing GAEZ v5 through the new GAEZ v5 Data Portal (https://data.apps.fao.org/gaez/). This Model Documentation is specifically recommended for AEZ modelers and users such as researchers and planners at national and international research institutes and multilateral organizations dealing with sustainable utilization of land resources, agricultural development and food security.
 
+## Citation
+FAO & IIASA. 2025. Global Agro-ecological Zoning version 5 (GAEZ v5) Model documentation. Rome and Laxenburg.
 
 ## Acknowledgements
-The Global Agro-Ecological Zoning (GAEZ) draws on a wealth of land evaluation and agricultural technical assessment activities resulting of decades of collaboration between FAO and IIASA that have contributed to the process of developing the GAEZ conceptual framework and its databases. The authors thank all those who provided inputs and comments through the years to improve land evaluation and the GAEZ methodological approach. We also acknowledge for their support and comments XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.
-Funding from FAO, IIASA and support of its National Member Organizations is gratefully acknowledged.
+The work on the Global Agro-Ecological Zoning version 5 (GAEZ v5) would not have been possible without the dedicated work of Günther Fischer, Harrij van Velthuizen, and Sylvia Tramberend from IIASA; Freddy Nachtergaele; and Federica Chiozza, Mathieu Henry, and Livia Peiser from FAO.
+This version would not have been possible without the support in FAO of Dario Spiller, Rutendo Mukaratirwa, Shahla Asgharinia, Filippo Sarvia, Giulia Conchedda, and Gianluca Franceschini. At FAO, the support of colleagues from the Land and Water Division and Digital FAO and Agro-Informatics Division is gratefully acknowledged.
+The authors gratefully acknowledge all those who provided feedback and insights throughout the GAEZ v5 consultations over the years, helping to enhance land evaluation and refine the GAEZ methodological framework.
 
 
 ## Abbreviations and acronyms
@@ -27,7 +30,7 @@ Funding from FAO, IIASA and support of its National Member Organizations is grat
 | AEZ      | Agro-Ecological Zones                                                 |
 | AWC      | Available soil Water Capacity                                         |
 | CMIP6    | Coupled Model Inter-comparison Project Phase 6                        |
-| DEM      | Digital Elevation Model                                               |
+| DEM      | Digital Elevation Model                                              |
 | ESM      | Earth System Model                                                    |
 | ETa      | Actual evapotranspiration                                             |
 | ETm      | Maximum evapotranspiration                                            |
