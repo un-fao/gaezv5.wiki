@@ -16,7 +16,7 @@ The current version of GAEZ v5 provides a further update of input data and exten
 This model system documentation provides updated information on the GAEZ v5 methodological structure and describes the conceptual framework of individual assessment modules in ten chapters. Model input parameters and additional technical information are provided in appendices. The document will also support users accessing GAEZ v5 through the new GAEZ v5 Data Portal (https://data.apps.fao.org/gaez/). This Model Documentation is specifically recommended for AEZ modelers and users such as researchers and planners at national and international research institutes and multilateral organizations dealing with sustainable utilization of land resources, agricultural development and food security.
 
 ## Citation
-FAO & IIASA. 2025. Global Agro-ecological Zoning version 5 (GAEZ v5) Model documentation. Rome and Laxenburg.
+FAO & IIASA. 2025. Global Agro-ecological Zoning version 5 (GAEZ v5) Model Documentation. https://github.com/un-fao/gaezv5/wiki
 
 ## Acknowledgements
 The work on the Global Agro-Ecological Zoning version 5 (GAEZ v5) would not have been possible without the dedicated work of Günther Fischer, Harrij van Velthuizen, and Sylvia Tramberend from IIASA; Freddy Nachtergaele; and Federica Chiozza, Matieu Henry, and Livia Peiser from FAO.
