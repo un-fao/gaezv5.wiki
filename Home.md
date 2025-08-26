@@ -6,7 +6,7 @@ The 2030 Agenda for Sustainable Development puts a strong emphasis on an integra
 More innovations and coordinated efforts are needed to sustainably improve the global supply chain, decrease food losses and waste, and ensure that all who are suffering from hunger and malnutrition have access to safe and nutritious food. The current trajectory of growth in agricultural production is unsustainable because of its negative impacts on natural resources and the environment. One-third of farmland is degraded, up to 75% of crop genetic diversity has been lost and 22% of animal breeds are at risk. Land, water, healthy soils and plant genetic resources are key inputs into food production, and their growing scarcity in many parts of the world with increased environmental challenges, such as climate change, make it imperative to use and manage them sustainably. 
 
 An integrated decision-making process at national and regional levels is needed to achieve synergies and adequately address trade-offs in land use, water allocation and climate mitigation measures to avert conflicts among agriculture, energy production and climate change mitigation. Even though traditional knowledge can address some of the challenges at community scale, the full spectrum of available farming possibilities at national, regional and global levels is not known. Little technological means and few comprehensive information systems are available to support well-informed plans or implementation of strategies.
-The Agro-Ecological Zones (AEZ) methodology is a successful approach used in land evaluation to support sustainable agricultural development. AEZ relies on well-established land evaluation principles to assess natural resources for identifying suitable agricultural land utilization options. It identifies resource limitations and opportunities based on plant eco-physiological characteristics, climatic and edaphic requirements of crops and it uses these for evaluating suitability and production potentials for individual crop types under specific input and management conditions. Managing the constraints imposed by agro-ecological conditions and knowing what the most viable crop options are, can facilitate planning decisions and induce choices that, while more productive, are sustainable and resilient to climatic variability.
+The Agro-Ecological Zoning (AEZ) methodology is a successful approach used in land evaluation to support sustainable agricultural development. AEZ relies on well-established land evaluation principles to assess natural resources for identifying suitable agricultural land utilization options. It identifies resource limitations and opportunities based on plant eco-physiological characteristics, climatic and edaphic requirements of crops and it uses these for evaluating suitability and production potentials for individual crop types under specific input and management conditions. Managing the constraints imposed by agro-ecological conditions and knowing what the most viable crop options are, can facilitate planning decisions and induce choices that, while more productive, are sustainable and resilient to climatic variability.
 
 The **Food and Agriculture Organization of the United Nations (FAO)** and the **International Institute for Applied Systems Analysis ([IIASA](https://iiasa.ac.at/))** have cooperated over several decades to develop and implement the AEZ modelling framework and databases. Both FAO and IIASA have been employing AEZ for evaluating land utilization potentials of natural resources in numerous assessments at global, regional and national scales.
 The AEZ methodology was initially implemented in the 1980s to assess the capacity of the world's natural resources to meet the needs of a fast-growing global population, particularly in developing countries. Rapid developments in computing and geo-information technology have produced increasingly detailed global databases and IT resources, which made possible the first global AEZ assessment in 2000 (GAEZ v1). Since then, Global AEZ assessments have released in 2002 (GAEZ v2), in 2012 (GAEZ v3), and 2021 (GAEZ v4).
@@ -27,17 +27,17 @@ The authors wish to thank all those who provided feedback and insights throughou
 ## Abbreviations and acronyms
 | Acronym  | Description                                                           |
 |----------|-----------------------------------------------------------------------|
-| AEZ      | Agro-Ecological Zones                                                 |
+| AEZ      | Agro-Ecological Zoning                                                |
 | AWC      | Available soil Water Capacity                                         |
 | CMIP6    | Coupled Model Inter-comparison Project Phase 6                        |
-| DEM      | Digital Elevation Model                                              |
+| DEM      | Digital Elevation Model                                               |
 | ESM      | Earth System Model                                                    |
 | ETa      | Actual evapotranspiration                                             |
 | ETm      | Maximum evapotranspiration                                            |
 | ETo      | Reference evapotranspiration                                          |
 | FAO      | Food and Agriculture Organization of the United Nations               |
 | Fm       | Modified Fournier Index                                               |
-| GAEZ     | Global Agro-ecological Zones                                          |
+| GAEZ     | Global Agro-ecological Zoning                                         |
 | HI       | Harvest index                                                         |
 | HWSD     | Harmonized World Soil Database                                        |
 | IIASA    | International Institute for Applied System Analysis                   |
